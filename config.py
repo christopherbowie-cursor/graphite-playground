@@ -1,0 +1,14 @@
+APP_NAME = "taskflow"
+VERSION = "0.4.1"
+MAX_TASKS = 100
+DEFAULT_PRIORITY = "medium"
+PRIORITIES = ["low", "medium", "high", "critical"]
+STORAGE_FILE = "tasks.json"
+DATE_FORMAT = "%Y-%m-%d %H:%M"
+COMPLETED_STATES = ["done", "archived"]
+ACTIVE_STATES = ["todo", "in_progress", "blocked"]
+ALL_STATES = ACTIVE_STATES + COMPLETED_STATES
+TAG_SEPARATOR = ","
+MAX_TAG_LENGTH = 24
+LOG_LEVEL = "INFO"
+ENABLE_COLORS = True
