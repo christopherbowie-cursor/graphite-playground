@@ -101,10 +101,10 @@ def validate_filters(filters):
     return errors
 
 
-def truncate(text, max_len=50):
+def truncate(text, max_len=50, suffix="..."):
     if len(text) <= max_len:
         return text
-    return text[: max_len - 3] + "..."
+    return text[: max_len - len(suffix)] + suffix
 
 
 def format_duration(start, end=None):
