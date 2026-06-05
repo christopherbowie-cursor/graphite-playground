@@ -3,6 +3,8 @@ from config import DEFAULT_PRIORITY, PRIORITIES, ACTIVE_STATES, DATE_FORMAT, TAG
 
 
 class Task:
+    """Task model for label-repro stack-2 testing."""
+
     def __init__(self, title, description="", priority=DEFAULT_PRIORITY, tags=None):
         self.id = None
         self.title = title
