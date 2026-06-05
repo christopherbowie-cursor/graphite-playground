@@ -5,6 +5,8 @@ from models import Task
 
 
 class TaskStore:
+    """JSON-backed task storage (label-repro multi-file PR)."""
+
     def __init__(self, path=None):
         self.path = path or STORAGE_FILE
         self._tasks = {}

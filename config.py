@@ -14,3 +14,4 @@ LOG_LEVEL = "INFO"
 ENABLE_COLORS = True
 BACKUP_ENABLED = False
 BACKUP_DIR = ".taskflow_backups"
+LABEL_REPRO_MULTI_FILE = True

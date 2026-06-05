@@ -108,6 +108,7 @@ def truncate(text, max_len=50, suffix="..."):
 
 
 def format_duration(start, end=None):
+    """Format elapsed time between two datetimes (label-repro multi-file)."""
     end = end or datetime.now()
     delta = end - start
     days = delta.days
