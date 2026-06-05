@@ -4,6 +4,9 @@ from utils import truncate, parse_relative_date, validate_filters, format_durati
 
 
 class TestTruncate(unittest.TestCase):
+    def test_label_repro_marker(self):
+        self.assertTrue(truncate("label-repro-tests-only", 50).startswith("label-repro"))
+
     def test_short_string(self):
         self.assertEqual(truncate("hello", 10), "hello")
 

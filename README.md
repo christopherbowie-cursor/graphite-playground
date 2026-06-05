@@ -2,6 +2,8 @@
 
 A minimal CLI task manager.
 
+> Label-repro docs-only PR: testing review.cursor.com labeling on markdown-only diffs.
+
 ## Usage
 
 ```bash
