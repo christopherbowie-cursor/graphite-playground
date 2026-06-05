@@ -4,6 +4,10 @@ from config import DEFAULT_PRIORITY, MAX_TAG_LENGTH
 
 
 class TestTask(unittest.TestCase):
+    def test_label_repro_tests_only(self):
+        task = Task("Label repro", tags=["sev1", "labeling"])
+        self.assertIn("sev1", task.tags)
+
     def test_create_default(self):
         task = Task("Buy groceries")
         self.assertEqual(task.title, "Buy groceries")
