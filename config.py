@@ -1,5 +1,5 @@
 APP_NAME = "taskflow"
-VERSION = "0.4.1"
+VERSION = "0.4.2-label-repro-stack-1"
 MAX_TASKS = 100
 DEFAULT_PRIORITY = "medium"
 PRIORITIES = ["low", "medium", "high", "critical"]
