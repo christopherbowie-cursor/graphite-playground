@@ -6,7 +6,7 @@ from utils import format_task_line, colorize, validate_filters, format_duration,
 
 
 def print_header():
-    print(colorize(f"\n  {APP_NAME} v{VERSION}", "bold"))
+    print(colorize(f"\n  {APP_NAME} v{VERSION} [label-repro stack-3]", "bold"))
     print(colorize("  " + "=" * 30, "dim"))
 
 
