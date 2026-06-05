@@ -102,6 +102,7 @@ def validate_filters(filters):
 
 
 def truncate(text, max_len=50, suffix="..."):
+    """Truncate text for display; label-repro small-utils PR."""
     if len(text) <= max_len:
         return text
     return text[: max_len - len(suffix)] + suffix
